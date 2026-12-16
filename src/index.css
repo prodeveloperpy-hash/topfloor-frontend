@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@layer base {
+  :root { font-family: 'Inter', system-ui, sans-serif; color: #475569; background: #F6F8FB; }
+  body { min-width: 320px; min-height: 100vh; }
+  button, input { outline: none; }
+  button { cursor: pointer; }
+  table { width: 100%; border-collapse: collapse; font-size: 11px; }
+  th { padding: 10px 14px; background: #F8FAFC; color: #64748B; font-size: 9px; font-weight: 700; letter-spacing: .045em; text-align: left; text-transform: uppercase; white-space: nowrap; }
+  td { padding: 11px 14px; border-top: 1px solid #F0F2F6; color: #64748B; }
+  tbody tr { transition: background .15s ease; }
+  tbody tr:hover { background: #FAFBFD; }
+  input[type="checkbox"] { accent-color: #4169E1; }
+}
+
+@layer components {
+  .field { @apply h-9 w-full rounded-lg border border-slate-200 bg-white px-3 text-[12px] text-slate-700 placeholder:text-slate-400 focus:border-blue-400 focus:ring-2 focus:ring-blue-100; }
+  .section-title { @apply text-[13px] font-bold text-[#101B35]; }
+  .section-sub { @apply mt-1 text-[10px] text-slate-400; }
+  .page-btn { @apply h-7 rounded-md border border-slate-200 bg-white px-2.5 text-[10px] font-semibold hover:bg-slate-50; }
+  .top-btn { @apply h-9 items-center gap-2 rounded-lg px-2.5 text-[11px] font-medium text-slate-500 hover:bg-slate-100; }
+  .detail-list { @apply mt-3 divide-y divide-slate-100 text-[11px]; }
+  .detail-list div { @apply flex justify-between gap-4 py-2.5; }
+  .detail-list dt { @apply text-slate-400; }
+  .detail-list dd { @apply text-right font-semibold text-slate-700; }
+}
+
+.logo-mark { position: relative; display: flex; align-items: flex-end; gap: 2px; width: 25px; height: 25px; padding: 5px; border-radius: 7px; background: #4169E1; }
+.logo-mark span { display:block; width:3px; border-radius:2px; background:white; }
+.logo-mark span:nth-child(1) { height:7px; opacity:.75; }
+.logo-mark span:nth-child(2) { height:13px; }
+.logo-mark span:nth-child(3) { height:10px; opacity:.85; }
+
+* { scrollbar-width: thin; scrollbar-color: #CBD5E1 transparent; }
